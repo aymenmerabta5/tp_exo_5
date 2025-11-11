@@ -25,10 +25,8 @@ class StudentDetailDialog extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              // Header with blurred background and profile picture
               _buildHeader(),
               const SizedBox(height: 40),
-              // Name and profession
               Text(
                 student.name,
                 style: const TextStyle(
@@ -45,13 +43,10 @@ class StudentDetailDialog extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 20),
-              // Social media icons
               _buildSocialIcons(),
               const SizedBox(height: 24),
-              // Statistics
               _buildStatistics(),
               const SizedBox(height: 24),
-              // About section
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 24),
                 child: Column(
